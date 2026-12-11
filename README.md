@@ -7,7 +7,7 @@ I'm a junior developer passionate about building modern web applications and bac
 - **Frontend:** React, Next.js, JavaScript, HTML, CSS, Tailwind CSS
 - **Backend:** Node.js, NestJS, REST APIs
 - **Database:** MongoDB, PostgreSQL
-- **Tools:** Git, GitHub, VS Code, npm, Webpack, Trello
+- **Tools:** Git, GitHub, VS Code, npm, Trello
 
 ## 🌱 Currently Learning
 - Next.js
